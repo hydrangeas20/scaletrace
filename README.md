@@ -46,7 +46,7 @@ Although the recovered exponents differ from the original Chinchilla study, the 
 
 # Experimental Setup
 
-- **Framework:** JAX + Flax
+- **Framework:** Pytorch
 - **Hardware:** NVIDIA T4 GPU
 - **Corpus:** Twelve Python standard library modules
 - **Models:** Five transformer sizes (35K–19M parameters)
