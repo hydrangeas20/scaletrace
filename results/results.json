@@ -1,0 +1,31 @@
+{
+  "full_grid": {
+    "A": 192.3909,
+    "alpha": 0.3788,
+    "B": 50168.1563,
+    "beta": 0.7952,
+    "E": 0.0,
+    "r2_log_space": 0.8759
+  },
+  "high_data_regime_D_ge_200k": {
+    "A": 2339.1901,
+    "alpha": 0.6163,
+    "B": 449.839,
+    "beta": 0.4207,
+    "E": 0.1838,
+    "r2_log_space": 0.862
+  },
+  "reference": {
+    "source": "Hoffmann et al. 2022 Chinchilla",
+    "alpha_approx": 0.34,
+    "beta_approx": 0.28
+  },
+  "corpus": "12 Python standard library modules, byte-level encoding",
+  "models": "5 transformer configurations, 35,712 to 19,079,168 parameters",
+  "token_budgets": [
+    10000,
+    50000,
+    200000,
+    500000
+  ]
+}
